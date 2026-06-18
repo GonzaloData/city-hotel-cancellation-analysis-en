@@ -1,0 +1,277 @@
+{
+  "base": {
+    "total_bookings_all_hotels": 86999,
+    "total_city": 53050,
+    "total_canceled_city": 15953,
+    "cancel_rate_pct": 30.07,
+    "query": "Q0/Q1"
+  },
+  "segment": {
+    "Online TA": {
+      "cancel_rate_pct": 36.1,
+      "canceled": 12543,
+      "n": 34743,
+      "query": "Q4"
+    },
+    "Groups": {
+      "cancel_rate_pct": 33.87,
+      "canceled": 887,
+      "n": 2619,
+      "query": "Q4"
+    },
+    "Aviation": {
+      "cancel_rate_pct": 19.91,
+      "canceled": 45,
+      "n": 226,
+      "query": "Q4"
+    },
+    "Offline TA/TO": {
+      "cancel_rate_pct": 17.35,
+      "canceled": 1255,
+      "n": 7235,
+      "query": "Q4"
+    },
+    "Direct": {
+      "cancel_rate_pct": 16.43,
+      "canceled": 905,
+      "n": 5509,
+      "query": "Q4"
+    },
+    "Corporate": {
+      "cancel_rate_pct": 11.86,
+      "canceled": 263,
+      "n": 2217,
+      "query": "Q4"
+    },
+    "Complementary": {
+      "cancel_rate_pct": 10.62,
+      "canceled": 53,
+      "n": 499,
+      "query": "Q4"
+    },
+    "_online_ta_vs_rest": {
+      "online_ta_pct_of_all_cancellations": 78.62,
+      "online_ta_pct_of_volume": 65.49,
+      "rest_cancel_rate_pct": 18.62,
+      "query": "Q6/Q7 (denominator = all city cancellations -> 78.62%, headline 79%)"
+    }
+  },
+  "lead_time": {
+    "0-7": {
+      "cancel_rate_pct": 10.51,
+      "canceled": 1028,
+      "n": 9782,
+      "query": "Q3"
+    },
+    "8-30": {
+      "cancel_rate_pct": 27.86,
+      "canceled": 2922,
+      "n": 10488,
+      "query": "Q3"
+    },
+    "31-90": {
+      "cancel_rate_pct": 33.17,
+      "canceled": 5008,
+      "n": 15100,
+      "query": "Q3"
+    },
+    "91-180": {
+      "cancel_rate_pct": 36.72,
+      "canceled": 4223,
+      "n": 11502,
+      "query": "Q3"
+    },
+    "180+": {
+      "cancel_rate_pct": 44.87,
+      "canceled": 2772,
+      "n": 6178,
+      "query": "Q3"
+    }
+  },
+  "deposit": {
+    "Non Refund": {
+      "cancel_rate_pct": 97.16,
+      "canceled": 820,
+      "n": 844,
+      "query": "Q8",
+      "lead_time_avg": 223.7,
+      "lead_time_median": 198.5
+    },
+    "Refundable": {
+      "cancel_rate_pct": 66.67,
+      "canceled": 10,
+      "n": 15,
+      "query": "Q8",
+      "lead_time_avg": 82.5,
+      "lead_time_median": 52.0
+    },
+    "No Deposit": {
+      "cancel_rate_pct": 28.98,
+      "canceled": 15123,
+      "n": 52191,
+      "query": "Q8",
+      "lead_time_avg": 75.2,
+      "lead_time_median": 49.0
+    }
+  },
+  "special_requests": {
+    "0": {
+      "cancel_rate_pct": 38.36,
+      "canceled": 10049,
+      "n": 26197,
+      "pct_of_volume": 49.38,
+      "pct_of_cancellations": 62.99,
+      "query": "Q12"
+    },
+    "1+": {
+      "cancel_rate_pct": 21.99,
+      "canceled": 5904,
+      "n": 26853,
+      "pct_of_volume": 50.62,
+      "pct_of_cancellations": 37.01,
+      "query": "Q12"
+    }
+  },
+  "risk_cross": {
+    "Online TA | lead >90": {
+      "cancel_rate_pct": 44.7,
+      "canceled": 5419,
+      "n": 12122,
+      "query": "Q15"
+    },
+    "Online TA | lead 0-90": {
+      "cancel_rate_pct": 31.49,
+      "canceled": 7124,
+      "n": 22621,
+      "query": "Q15"
+    },
+    "Rest | lead >90": {
+      "cancel_rate_pct": 28.36,
+      "canceled": 1576,
+      "n": 5558,
+      "query": "Q15"
+    },
+    "Rest | lead 0-90": {
+      "cancel_rate_pct": 14.37,
+      "canceled": 1832,
+      "n": 12747,
+      "query": "Q15"
+    },
+    "_profile_share": {
+      "n": 12122,
+      "pct_of_volume": 22.9,
+      "canceled": 5419,
+      "pct_of_cancellations": 34.0,
+      "query": "Q15"
+    }
+  },
+  "customer_signals": {
+    "repeat_guest_0": {
+      "cancel_rate_pct": 30.67,
+      "canceled": 15765,
+      "n": 51394,
+      "query": "Q13"
+    },
+    "repeat_guest_1": {
+      "cancel_rate_pct": 11.35,
+      "canceled": 188,
+      "n": 1656,
+      "query": "Q13"
+    },
+    "prev_cancellations_0": {
+      "cancel_rate_pct": 29.2,
+      "canceled": 15148,
+      "n": 51878,
+      "query": "Q13b"
+    },
+    "prev_cancellations_1": {
+      "cancel_rate_pct": 80.35,
+      "canceled": 773,
+      "n": 962,
+      "query": "Q13b"
+    },
+    "prev_cancellations_2+": {
+      "cancel_rate_pct": 15.24,
+      "canceled": 32,
+      "n": 210,
+      "query": "Q13b"
+    },
+    "prev_1_no_deposit": {
+      "cancel_rate_pct": 75.68,
+      "n": 777,
+      "query": "Q14"
+    }
+  },
+  "adr_quartiles": {
+    "Q1": {
+      "adr_min": 0.0,
+      "adr_max": 84.33,
+      "cancel_rate_pct": 23.33,
+      "n": 13263,
+      "query": "Q10",
+      "note": "NTILE ties -> reproducible within +/-0.1pp"
+    },
+    "Q2": {
+      "adr_min": 84.33,
+      "adr_max": 105.4,
+      "cancel_rate_pct": 29.03,
+      "n": 13263,
+      "query": "Q10",
+      "note": "NTILE ties -> reproducible within +/-0.1pp"
+    },
+    "Q3": {
+      "adr_min": 105.4,
+      "adr_max": 134.1,
+      "cancel_rate_pct": 33.17,
+      "n": 13262,
+      "query": "Q10",
+      "note": "NTILE ties -> reproducible within +/-0.1pp"
+    },
+    "Q4": {
+      "adr_min": 134.1,
+      "adr_max": 510.0,
+      "cancel_rate_pct": 34.76,
+      "n": 13262,
+      "query": "Q10",
+      "note": "NTILE ties -> reproducible within +/-0.1pp"
+    }
+  },
+  "descriptives": {
+    "lead_time": {
+      "mean": 77.61,
+      "median": 50.0,
+      "min": 0,
+      "max": 629,
+      "std": 82.01,
+      "query": "Q1"
+    },
+    "adr": {
+      "mean": 111.3,
+      "median": 105.4,
+      "min": 0.0,
+      "max": 510.0,
+      "std": 41.93,
+      "query": "Q1"
+    },
+    "total_of_special_requests": {
+      "mean": 0.71,
+      "median": 1.0,
+      "min": 0,
+      "max": 5,
+      "std": 0.83,
+      "query": "Q1"
+    }
+  },
+  "seasonality_april": {
+    "2016": {
+      "cancel_rate_pct": 31.1,
+      "n": 2402,
+      "query": "Q2"
+    },
+    "2017": {
+      "cancel_rate_pct": 37.5,
+      "n": 2649,
+      "query": "Q2"
+    }
+  }
+}

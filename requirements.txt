@@ -1,0 +1,5 @@
+# Analysis: Python for cleaning/profiling and SQL (DuckDB) for the analysis.
+pandas
+duckdb
+jupyter
+jinja2  # required by pandas .style (table rendering) in the notebooks

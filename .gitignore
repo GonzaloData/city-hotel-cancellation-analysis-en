@@ -1,0 +1,22 @@
+# Raw data: not version-controlled (download per data/raw/README.md).
+# The clean dataset (data/clean/) is published: CC BY 4.0 license.
+data/raw/*
+!data/raw/README.md
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# System / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Office temporary files
+~$*
+.~lock.*
