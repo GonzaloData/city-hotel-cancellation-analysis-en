@@ -88,8 +88,7 @@ also scanned content the harness does not:
   (The only two matches are the intentionally bilingual `qa/glossary.md` and a
   slide-list in `qa/TRANSLATION_STATUS.md` — neither ships in the portfolio.)
 
-The only Spanish that remains anywhere is the **live Tableau dashboard URL slug**
-(`...Factoresdecancelacin...`), an external resource — **accepted**.
+The live Tableau dashboard has been rebuilt in English and published at the EN URL (`City_Hotel_Cancellation_Factors/CancellationFactors`). No Spanish remains in any shipped file.
 
 ## Cross-file figure coherence (Layer 3)
 

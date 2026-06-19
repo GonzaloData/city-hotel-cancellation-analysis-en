@@ -4,7 +4,7 @@
 
 > **SQL (DuckDB) · Python (pandas) · Jupyter · Tableau** — a reproducible analysis, documented end to end.
 
-📊 **Interactive dashboard:** [City Hotel — Cancellation drivers (Tableau Public)](https://public.tableau.com/app/profile/gonzalo.gil.pereira2437/viz/CityHotelFactoresdecancelacindereservas/Factoresdecancelacin)
+📊 **Interactive dashboard:** [City Hotel — Cancellation drivers (Tableau Public)](https://public.tableau.com/app/profile/gonzalo.gil.pereira2437/viz/City_Hotel_Cancellation_Factors/CancellationFactors)
 
 ---
 
